@@ -100,6 +100,18 @@ $$.command('hello', function(name, sender, label, args){
 });
 ```
 
+### PldrJS.saveData
+#### 설명
+PldrJS.Script.saveData의 별칭입니다.
+
+### PldrJS.loadData
+#### 설명
+PldrJS.Script.loadData의 별칭입니다.
+
+### PldrJS.removeData
+#### 설명
+PldrJS.Script.removeData의 별칭입니다.
+
 ## 변수
 ### PldrJS.console
 #### 설명
