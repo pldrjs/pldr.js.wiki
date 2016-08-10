@@ -9,7 +9,7 @@
 
 ### PldrJS.Event.on(eventName, handler[, priority])
 #### 매개변수
-##### eventName
+##### eventName: string
 이벤트 이름 혹은 패키지명을 포함한 이벤트 클래스명
 
 이벤트 이름 목록:
@@ -112,4 +112,47 @@ signchange
 spawnchange
 thunderchange
 weatherchange
+```
+
+##### handler: function
+해당 이벤트가 발생할 경우 이벤트 오브젝트를 매개변수로 호출될 함수.
+해당 함수내에서 preventDefault()를 실행할 경우, event.setCancelled()와 동일한 기능을 실행합니다.
+
+#### 설명
+이벤트가 실행될 경우, handler를 실행시킵니다.
+
+#### 예제
+```js
+$$.on('blockbreak', function(event){
+    $$.print('블록 부수는 것이 방지되었습니다.');
+    preventDefault();
+});
+```
+
+### PldrJS.Event.getEvent(eventName)
+#### 매개변수
+##### eventName: string
+얻어올 이벤트명
+
+#### 설명
+이벤트명으로 이벤트를 얻어옵니다.
+
+#### 예제
+```js
+//플레이어가 터치할 경우
+$$.Event.on('playerinteract', function(e){
+	var player = e.getPlayer();
+
+	//이벤트를 만들고
+	var ExplosionPrimeEvent = $$.Event.getEvent('explosionprime');
+	var myEvent = new ExplosionPrimeEvent(player, 5);
+	myEvent.setBlockBreaking(false);
+
+	//이벤트를 전달함
+	$$.Event.emit(myEvent);
+
+	if(!myEvent.isCancelled()){
+		$$.Level.explode($$.Player.level(player), $$.Player.x(player), $$.Player.y(player), $$.Player.z(player), 5, false);
+	}
+});
 ```
