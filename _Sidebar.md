@@ -9,3 +9,5 @@
   * [PldrJS.ParticleType](https://github.com/pldrjs/pldr.js/wiki/ParticleType)
   * [PldrJS.Player](https://github.com/pldrjs/pldr.js/wiki/Player)
   * [PldrJS.Script](https://github.com/pldrjs/pldr.js/wiki/Script)
+
+### [Tutorial](https://github.com/pldrjs/pldr.js/wiki/Tutorial)
