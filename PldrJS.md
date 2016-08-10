@@ -1,17 +1,3 @@
-# Table of Contents
-* [명령어](#%EB%AA%85%EB%A0%B9%EC%96%B4)
-  * [PldrJS.disabled](#pldrjsdisabledhandler)
-  * [PldrJS.modTick](#pldrjsmodtickhandler)
-  * [PldrJS.command](#pldrjscommandname-handler)
-  * [PldrJS.getPlugin](#pldrjsgetplugin)
-  * [PldrJS.getServer](#pldrjsgetserver)
-  * [PldrJS.getPluginManager](#pldrjsgetplguinmanager)
-  * [PldrJS.print](#pldrjsprinttext)
-  * [PldrJS.registerCommand](#pldrjsregistercommandcommand-description-usage)
-* [변수](#%EB%B3%80%EC%88%98)
-  * [PldrJS.console](#pldrjsconsole)
-  * [PldrJS.Stage](#pldrjsstage)
-
 ## 명령어
 ### PldrJS.disabled(handler)
 #### 매개변수
@@ -27,7 +13,6 @@ $$.disabled(function(){
     $$.print("서버가 꺼졌습니다.");
 });
 ```
-[^](#table-of-contents)
 
 ### PldrJS.modTick(handler)
 #### 매개변수
@@ -43,7 +28,6 @@ $$.modTick(function(){
     $$.print("1 tick!");
 });
 ```
-[^](#table-of-contents)
 
 ### PldrJS.command(name, handler)
 #### 매개변수
@@ -63,7 +47,6 @@ $$.command('hello', function(name, sender, label, args){
     sender.sendMessage("안녕하세요?");
 });
 ```
-[^](#table-of-contents)
 
 ### PldrJS.getPlugin()
 #### 설명
@@ -73,17 +56,14 @@ PldrJS 플러그인을 반환합니다.
 ```js
 $$.print($$.getPlugin().getName()); //PldrJS
 ```
-[^](#table-of-contents)
 
 ### PldrJS.getServer()
 #### 설명
 Server 인스턴스를 반환합니다.
-[^](#table-of-contents)
 
 ### PldrJS.getPlguinManager()
 #### 설명
 PluginManager 인스턴스를 반환합니다.
-[^](#table-of-contents)
 
 ### PldrJS.print(text)
 #### 매개변수
@@ -97,7 +77,6 @@ PluginManager 인스턴스를 반환합니다.
 ```js
 $$.print("Hello, World!");
 ```
-[^](#table-of-contents)
 
 ### PldrJS.registerCommand(command, description, usage)
 #### 매개변수
@@ -120,7 +99,6 @@ $$.command('hello', function(name, sender, label, args){
     sender.sendMessage("Hello, " + args[0]);
 });
 ```
-[^](#table-of-contents)
 
 ## 변수
 ### PldrJS.console
@@ -131,7 +109,6 @@ $$.command('hello', function(name, sender, label, args){
 ```js
 $$.console.info("Hello, World!");
 ```
-[^](#table-of-contents)
 
 ### PldrJS.Stage
 #### 설명
@@ -150,4 +127,3 @@ $$.Stage.setScene(scene);
 $$.Stage.setTitle("Hello, World!");
 $$.Stage.show();
 ```
-[^](#table-of-contents)
