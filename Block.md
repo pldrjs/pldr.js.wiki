@@ -1,1 +1,1 @@
-No methods, variables yet :cry: 
+아직 아무 명령어나 변수도 없습니다. :cry: 
