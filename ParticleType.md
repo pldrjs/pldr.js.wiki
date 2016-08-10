@@ -1,0 +1,35 @@
+## 변수
+```
+PldrJS.ParticleType.bubble: 1
+PldrJS.ParticleType.critical: 2
+PldrJS.ParticleType.smoke: 3
+PldrJS.ParticleType.explode: 4
+PldrJS.ParticleType.white_smoke: 5
+PldrJS.ParticleType.flame: 6
+PldrJS.ParticleType.lava: 7
+PldrJS.ParticleType.large_smoke: 8
+PldrJS.ParticleType.redstone: 9
+PldrJS.ParticleType.item_break: 10
+PldrJS.ParticleType.snowball_poof: 11
+PldrJS.ParticleType.large_explode: 12
+PldrJS.ParticleType.huge_explode: 13
+PldrJS.ParticleType.mob_flame: 14
+PldrJS.ParticleType.heart: 15
+PldrJS.ParticleType.terrain: 16
+PldrJS.ParticleType.town_aura: 17
+PldrJS.ParticleType.portal: 18
+PldrJS.ParticleType.water_splash: 19
+PldrJS.ParticleType.water_wake: 20
+PldrJS.ParticleType.drip_water: 21
+PldrJS.ParticleType.drip_lava: 22
+PldrJS.ParticleType.dust: 23
+PldrJS.ParticleType.mob_spell: 24
+PldrJS.ParticleType.mob_spell_ambient: 25
+PldrJS.ParticleType.mob_spell_instantaneous: 26
+PldrJS.ParticleType.ink: 27
+PldrJS.ParticleType.slime: 28
+PldrJS.ParticleType.rain_splash: 29
+PldrJS.ParticleType.villager_angry: 30
+PldrJS.ParticleType.villager_happy: 31
+PldrJS.ParticleType.enchantment_table: 32
+```
