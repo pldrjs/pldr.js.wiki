@@ -2,15 +2,17 @@
 ### PldrJS.disabled(handler)
 #### 매개변수
 ##### handler: function
-서버가 꺼질 때 호출될 함수
+PldrJS 플러그인이 비활성화 될 때 호출되는 함수
+
+>주의: disabled 가 호출되었다고 항상 서버가 꺼졌다고 확언할 수는 없습니다. 플러그인 관리 플러그인이 PldrJS 플러그인만을 비활성화 할 수도 있습니다.
 
 #### 설명
-서버가 꺼질 때 주어진 handler를 호출합니다.
+PldrJS 플러그인이 비활성화 될 때 주어진 handler를 호출합니다.
 
 #### 예시
 ```js
 $$.disabled(function(){
-    $$.print("서버가 꺼졌습니다.");
+    $$.print("PldrJS 플러그인이 비활성화 되었습니다.");
 });
 ```
 
