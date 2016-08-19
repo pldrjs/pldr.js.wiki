@@ -38,6 +38,11 @@ $$.Script.Event.emit('hello', 'Khinenw');
 // Hello, Khinenw
 // Welcome, Khinenw
 ```
+
+### PldrJS.Script.flush()
+#### 설명
+PldrJS.Script.saveData 혹은 PldrJS.Script.removeData로 인해 변경된 사항을 디스크에 기록합니다.
+
 ### PldrJS.Script.saveData(scriptName, key, value)
 #### 매개변수
 ##### scriptName: string
@@ -51,7 +56,9 @@ $$.Script.Event.emit('hello', 'Khinenw');
 
 #### 설명
 파일에 변수를 저장합니다.
-클래스나 함수 등은 저장할 수 없으며, object, boolean, Number, string, array 등만 저장할 수 있습니다.
+클래스나 함수 등은 저장할 수 없으며, object, boolean, Number, string, array 등만 저장할 수 있습니다.  
+**`PldrJS.Script.flush()`가 호출되기 전까지는 파일에 저장되지 않습니다.**  
+**PldrJS.Script.flush는 10초에 한번씩 자동으로 호출됩니다.**
 
 ### PldrJS.Script.loadData(scriptName, key)
 #### 매개변수
@@ -74,7 +81,9 @@ $$.Script.Event.emit('hello', 'Khinenw');
 불러올 변수 이름
 
 #### 설명
-key와 같은 이름을 가지고 있는 저장된 변수를 지웁니다.
+key와 같은 이름을 가지고 있는 저장된 변수를 지웁니다.  
+**`PldrJS.Script.flush()`가 호출되기 전까지는 파일에 저장되지 않습니다.**  
+**PldrJS.Script.flush는 10초에 한번씩 자동으로 호출됩니다.**  
 
 ## 변수
 ### PldrJS.Script.dataFile
