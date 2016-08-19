@@ -124,9 +124,14 @@ PldrJS.Script.removeData의 별칭입니다.
 $$.console.info("Hello, World!");
 ```
 
+### PldrJS.GUIEnabled
+#### 설명
+JavaFX 스테이지 사용이 가능할 경우 true, 아닐경우 false입니다.
+
 ### PldrJS.Stage
 #### 설명
 제공되는 JavaFX 스테이지 입니다.
+PldrJS.GUIEnabled가 false일 경우 PldrJS.Stage는 undefined입니다.
 
 #### 예시
 ```js
