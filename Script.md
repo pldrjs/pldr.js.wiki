@@ -41,7 +41,8 @@ $$.Script.Event.emit('hello', 'Khinenw');
 
 ### PldrJS.Script.flush()
 #### 설명
-PldrJS.Script.saveData 혹은 PldrJS.Script.removeData로 인해 변경된 사항을 디스크에 기록합니다.
+PldrJS.Script.saveData 혹은 PldrJS.Script.removeData로 인해 변경된 사항을 디스크에 기록합니다.  
+이 명령어는 10초에 한번과 서버가 **정상적으로** 꺼질 때 자동으로 호출됩니다.  
 
 ### PldrJS.Script.saveData(scriptName, key, value)
 #### 매개변수
